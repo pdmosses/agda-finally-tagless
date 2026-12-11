@@ -1,0 +1,6 @@
+include:
+  - .
+  - src
+  - lib/agda-stdlib/src
+  - lib/agda-categories/src
+  - lib/ternary.agda/src

@@ -9,7 +9,7 @@ open import Data.Product renaming (_×_ to _P×_ )
 import Data.Sum     as S 
 import Data.List    as L
 open import Data.Unit using (⊤ ; tt)
-open import Data.String
+open import Data.String hiding (_≤_)
 open import Data.Empty
 
 import Relation.Binary.PropositionalEquality as P

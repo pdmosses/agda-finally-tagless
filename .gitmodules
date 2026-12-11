@@ -1,9 +1,9 @@
 [submodule "lib/agda-stdlib"]
 	path = lib/agda-stdlib
-	url = git@github.com:agda/agda-stdlib.git
+	url = https://github.com/agda/agda-stdlib
 [submodule "lib/agda-categories"]
 	path = lib/agda-categories
-	url = git@github.com:agda/agda-categories.git
+	url = https://github.com/agda/agda-categories
 [submodule "lib/ternary.agda"]
 	path = lib/ternary.agda
-	url = git@github.com:ajrouvoet/ternary.agda.git
+	url = https://github.com/ajrouvoet/ternary.agda

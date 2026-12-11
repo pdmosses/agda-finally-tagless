@@ -201,7 +201,7 @@ term₃-eval = term₃
 
 {- Pretty printing -}
 
-open import Data.String
+open import Data.String hiding (_≤_)
 open import Agda.Builtin.String renaming (primShowNat to showℕ)
 
 PP : T → Set
